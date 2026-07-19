@@ -1,4 +1,3 @@
-[ReadMe.md](https://github.com/user-attachments/files/30163375/ReadMe.md)
 # University Course Planner
 
 ## Description
@@ -40,3 +39,5 @@ The project demonstrates:
 I chose this project because it combines several important programming concepts in a practical example. It is a project where the code structure is easy to understand, but it still requires thinking about how different parts of a program interact.
 
 While developing it, I focused not only on making the program work, but also on writing readable code that can be explained clearly to other students.
+
+Disclaimer: I did use AI for a few elements in order to enhance the program and to try to add perfectionist touches.
